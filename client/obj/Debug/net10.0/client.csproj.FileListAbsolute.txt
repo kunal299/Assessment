@@ -1,0 +1,14 @@
+/Users/kunalmali/Desktop/Assessment/client/obj/Debug/net10.0/client.GeneratedMSBuildEditorConfig.editorconfig
+/Users/kunalmali/Desktop/Assessment/client/obj/Debug/net10.0/client.AssemblyInfoInputs.cache
+/Users/kunalmali/Desktop/Assessment/client/obj/Debug/net10.0/client.AssemblyInfo.cs
+/Users/kunalmali/Desktop/Assessment/client/obj/Debug/net10.0/client.csproj.CoreCompileInputs.cache
+/Users/kunalmali/Desktop/Assessment/client/bin/Debug/net10.0/client
+/Users/kunalmali/Desktop/Assessment/client/bin/Debug/net10.0/client.deps.json
+/Users/kunalmali/Desktop/Assessment/client/bin/Debug/net10.0/client.runtimeconfig.json
+/Users/kunalmali/Desktop/Assessment/client/bin/Debug/net10.0/client.dll
+/Users/kunalmali/Desktop/Assessment/client/bin/Debug/net10.0/client.pdb
+/Users/kunalmali/Desktop/Assessment/client/obj/Debug/net10.0/client.dll
+/Users/kunalmali/Desktop/Assessment/client/obj/Debug/net10.0/refint/client.dll
+/Users/kunalmali/Desktop/Assessment/client/obj/Debug/net10.0/client.pdb
+/Users/kunalmali/Desktop/Assessment/client/obj/Debug/net10.0/client.genruntimeconfig.cache
+/Users/kunalmali/Desktop/Assessment/client/obj/Debug/net10.0/ref/client.dll
